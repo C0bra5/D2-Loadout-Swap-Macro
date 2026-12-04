@@ -6,7 +6,7 @@
 TraySetIcon("./icon.ico")
 ;@Ahk2Exe-IgnoreEnd
 
-D2SWAPPER_VERSION := "1.1.0 beta 3"
+D2SWAPPER_VERSION := "1.1.0"
 D2SWAPPER_WINDOW_TITLE := "Destiny 2 Loadout Swapper v" . D2SWAPPER_VERSION
 D2SWAPPER_NEEDS_D2 := true
 D2SWAPPER_OVERRIDE_RES := false
